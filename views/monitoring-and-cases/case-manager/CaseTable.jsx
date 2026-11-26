@@ -208,7 +208,7 @@ export default function CaseTable({
       size: 130,
       cell: ({ row }) => (
         <div className="text-end">
-          <span className="text-xs text-neutral-500">{fmtAUD(row.original.netActivity)}</span>
+          <span className=" text-neutral-900">{fmtAUD(row.original.netActivity)}</span>
         </div>
       ),
     },

@@ -97,6 +97,7 @@ export default function PoiStep({ caseData, caseId, onCaseChange, wizard }) {
         .toLowerCase(),
     ),
   );
+  console.log({ customerPois });
   const pendingLegacy = legacyPois.filter((p) => !known.has(String(p.name).trim().toLowerCase()));
 
   return (
