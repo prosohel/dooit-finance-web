@@ -1,0 +1,1082 @@
+[
+  {
+    "_id": "OS-NK-223BSVnvKHYB96adihNXXZ",
+    "additional_info": "IMO number: 9422964",
+    "addresses": [],
+    "adverse_media": [],
+    "birth_years": [],
+    "blocking_keys": ["M:AFR", "M:APR", "M:K", "S:A160", "S:A600", "S:K000"],
+    "call_sign": "UBIM2",
+    "categories": ["SAN", "MARE", "CRIME"],
+    "citizenship": [],
+    "content_hash": "dc5d352238dbc8a36716d0d9222be353f1c008b9",
+    "countries": [],
+    "datasets": [
+      "eu_journal_sanctions",
+      "eu_sanctions_map",
+      "ch_seco_sanctions",
+      "ua_war_sanctions"
+    ],
+    "date_of_birth": null,
+    "enforcements": [],
+    "entity_type": "Vessel",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2026-07-30T08:48:01",
+    "gender": null,
+    "identification_numbers": [],
+    "imo_number": "IMO9422964",
+    "imo_number_raw": "IMO9422964",
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2026-11-16T09:16:08",
+    "last_seen": "2026-11-29T12:25:05",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": ["2026-11-04"],
+    "listing_info": null,
+    "mmsi": "273368990",
+    "name_variants": ["abrau", "ayfer ka"],
+    "names": [
+      {
+        "name": "Abrau",
+        "normalized": "abrau",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      },
+      {
+        "name": "Ayfer Ka",
+        "normalized": "ayfer ka",
+        "alias_type": "Previous Name",
+        "is_primary": false,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": [],
+    "os_schema": "Vessel",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": null,
+    "primary_name": "Abrau",
+    "referent_count": 5,
+    "relationships": [
+      {
+        "type": "Owns",
+        "related_entity": "Ownership"
+      }
+    ],
+    "restrictions": {},
+    "sanction_reasons": [
+      "Transport crude oil or petroleum products as or mineral products that originate in Russia or are exported from Russia and practice irregular and high-risk shipping practices as set out in the International Maritime Organisation General Assembly resolution A.1192(33).",
+      "Article 3s(2), point (b): transport crude oil or petroleum products as listed in Annex XXV or mineral products that originate in Russia or are exported from Russia and practice irregular and high-risk shipping practices as set out in the International Maritime Organisation General Assembly resolution A.1192(33)."
+    ],
+    "sanctions_lists": [
+      "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "State Secretariat for Economic Affairs",
+      "ГУР МО України",
+      "Council of the European Union"
+    ],
+    "sanctions_programs": [
+      "EU-MARE",
+      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41",
+      "SECO-UKRAINE",
+      "UA-WS-MARE",
+      "EU-RUS"
+    ],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": [
+      "https://war-sanctions.gur.gov.ua/en/transport/ships/1736",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0833",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601848",
+      "https://www.sanctionsmap.eu/",
+      "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "https://checko.ru/company/kontur-spb-1037821030928",
+      "https://www.vesselfinder.com/vessels/details/9422964",
+      "https://konturspb.ru/about/",
+      "https://war-sanctions.gur.gov.ua/en",
+      "https://konturspb.ru/fleet/?section=full&id=103"
+    ],
+    "topics": ["sanction", "mare.shadow", "poi"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": "ru",
+    "vessel_type": "Oil Products Tanker",
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-223CQDBzp8MRkdJMDiqXn3",
+    "additional_info": "(also MYANMAR YATAI INTERNATIONAL HOLDING GROUP CO., LTD.)",
+    "addresses": ["Hpa-An City", "Shwe Kokko Village, Myawaddy Township, Karen State"],
+    "adverse_media": [],
+    "birth_years": [],
+    "blocking_keys": [
+      "M:AKNMK",
+      "M:ANTSTRL",
+      "M:AT",
+      "M:KK",
+      "M:MNMR",
+      "M:N",
+      "M:SMRT",
+      "M:SN",
+      "M:SPSL",
+      "M:ST",
+      "M:X",
+      "S:C300",
+      "S:E154",
+      "S:I522",
+      "S:K200",
+      "S:M546",
+      "S:N000",
+      "S:S000",
+      "S:S113",
+      "S:S463",
+      "S:Y300",
+      "S:Z500"
+    ],
+    "call_sign": null,
+    "categories": ["REG", "SAN"],
+    "citizenship": [],
+    "content_hash": "929805c18cfe12b6806b0c27c4f8f3f49763559c",
+    "countries": ["mm"],
+    "datasets": [
+      "us_trade_csl",
+      "ext_us_ofac_press_releases",
+      "permid",
+      "us_ofac_sdn",
+      "us_sam_exclusions",
+      "opencorporates"
+    ],
+    "date_of_birth": null,
+    "enforcements": [],
+    "entity_type": "Organization",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2025-09-08T14:10:01",
+    "gender": null,
+    "identification_numbers": [
+      {
+        "type": "Registration Number",
+        "number": "103919088",
+        "normalized": "103919088",
+        "country": "mm"
+      }
+    ],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2026-09-02T02:22:05",
+    "last_seen": "2026-11-29T12:53:06",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": ["2026-02-26", "2025-09-18", "2026-02-26", "2026-02-26"],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": [
+      "city industrial new smart yatai",
+      "city new yatai",
+      "co group holding international ltd myanmar yatai",
+      "company group holding international ltd myanmar yatai",
+      "economic kokko shwe special zone",
+      "myanmar yatai international holding group co ltd",
+      "myanmar yatai international holding group company ltd",
+      "shwe kokko special economic zone",
+      "yatai new city",
+      "yatai smart industrial new city"
+    ],
+    "names": [
+      {
+        "name": "Myanmar Yatai International Holding Group Co., LTD.",
+        "normalized": "myanmar yatai international holding group co ltd",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      },
+      {
+        "name": "YATAI NEW CITY",
+        "normalized": "yatai new city",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Myanmar Yatai International Holding Group Co., Ltd",
+        "normalized": "myanmar yatai international holding group co ltd",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "SHWE KOKKO SPECIAL ECONOMIC ZONE",
+        "normalized": "shwe kokko special economic zone",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "YATAI SMART INDUSTRIAL NEW CITY",
+        "normalized": "yatai smart industrial new city",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Myanmar Yatai International Holding Group Company Ltd",
+        "normalized": "myanmar yatai international holding group company ltd",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": [],
+    "os_schema": "Company",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": null,
+    "primary_name": "Myanmar Yatai International Holding Group Co., LTD.",
+    "referent_count": 10,
+    "relationships": [],
+    "restrictions": {},
+    "sanction_reasons": ["Executive Order 13818 (Global Magnitsky)"],
+    "sanctions_lists": ["Office of Foreign Assets Control", "OFAC"],
+    "sanctions_programs": ["GLOMAG", "US-GLOMAG", "Reciprocal"],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": [
+      "https://home.treasury.gov/news/press-releases/sb0237",
+      "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54742",
+      "https://permid.org/1-5087304836",
+      "https://www.treasury.gov/resource-center/sanctions/Pages/default.aspx",
+      "https://sam.gov/data-services/Exclusions/Public%20V2?privacy=Public"
+    ],
+    "topics": ["debarment", "sanction"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-223yQP6hRaMuiALDCJ6xbY",
+    "additional_info": null,
+    "addresses": [
+      "УЛ. ДУБИНИНСКАЯ Д. 57 СТР. 2, Г.МОСКВА, 115054",
+      "Російська Федерація, 115054, м. Москва, вул. Дубінинська, буд. 57 (будова 2, антр. 1, прим. III, кімн. 12А)"
+    ],
+    "adverse_media": [],
+    "birth_years": [],
+    "blocking_keys": [
+      "M:APMJN",
+      "M:FTPFTLNST",
+      "M:LPLT",
+      "M:RP",
+      "M:SLNSK",
+      "M:TFRSTF",
+      "S:H610",
+      "S:L330",
+      "S:O425",
+      "S:T162",
+      "S:V211",
+      "S:Z352"
+    ],
+    "call_sign": null,
+    "categories": ["SAN"],
+    "citizenship": [],
+    "content_hash": "82e3de9e04985702870904a5fabcad6da8c31195",
+    "countries": ["ru"],
+    "datasets": ["ua_nsdc_sanctions", "ext_ru_egrul"],
+    "date_of_birth": null,
+    "enforcements": [],
+    "entity_type": "Organization",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2023-12-13T09:22:01",
+    "gender": null,
+    "identification_numbers": [
+      {
+        "type": "INN",
+        "number": "7725491052",
+        "normalized": "7725491052",
+        "country": null
+      },
+      {
+        "type": "OGRN",
+        "number": "1187746408761",
+        "normalized": "1187746408761",
+        "country": null
+      }
+    ],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2026-06-18T23:36:31",
+    "last_seen": "2026-11-29T08:22:06",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": ["2023-12-07"],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": [
+      "company group liability limited zelinsky",
+      "hrupp obmezhenoiu tovarystvo vidpovidalnistiu z zelinskyi",
+      "limited liability company zelinsky group",
+      "tovarystvo z obmezhenoiu vidpovidalnistiu zelinskyi hrupp"
+    ],
+    "names": [
+      {
+        "name": "Limited Liability Company \"Zelinsky Group\"",
+        "normalized": "limited liability company zelinsky group",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      },
+      {
+        "name": "Товариство з обмеженою відповідальністю \"Зелінський Групп\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Общество с ограниченной ответственностью \"Зелинский Групп\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Tovarystvo z obmezhenoiu vidpovidalnistiu \"Zelinskyi Hrupp\"",
+        "normalized": "tovarystvo z obmezhenoiu vidpovidalnistiu zelinskyi hrupp",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": [],
+    "os_schema": "Company",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": null,
+    "primary_name": "Limited Liability Company \"Zelinsky Group\"",
+    "referent_count": 2,
+    "relationships": [
+      {
+        "type": "Owns",
+        "related_entity": "Ownership"
+      }
+    ],
+    "restrictions": {},
+    "sanction_reasons": [],
+    "sanctions_lists": ["National Security and Defense Council"],
+    "sanctions_programs": ["813/2023", "UA-SA1644"],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": [
+      "https://www.president.gov.ua/documents/8132023-49165",
+      "https://drs.nsdc.gov.ua/"
+    ],
+    "topics": ["sanction"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-224TRezPqwzhQZ37exWxtX",
+    "additional_info": null,
+    "addresses": [],
+    "adverse_media": [],
+    "birth_years": [1992],
+    "blocking_keys": ["M:NKTNK", "M:SNFPR", "S:N235", "S:S516"],
+    "call_sign": null,
+    "categories": ["CRIME"],
+    "citizenship": [],
+    "content_hash": "6cca44624a0033a5daacca5844e135373b6af52c",
+    "countries": ["tj"],
+    "datasets": ["interpol_red_notices"],
+    "date_of_birth": "1992-06-28",
+    "enforcements": [],
+    "entity_type": "Individual",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2024-03-04T17:09:51",
+    "gender": "female",
+    "identification_numbers": [],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2025-10-06T18:27:01",
+    "last_seen": "2026-11-29T11:20:36",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": [],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": ["nikitenko sanavbari", "sanavbari nikitenko"],
+    "names": [
+      {
+        "name": "SANAVBARI NIKITENKO",
+        "normalized": "sanavbari nikitenko",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": ["ru"],
+    "os_schema": "Person",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": "KOFARNIKHON TOWN",
+    "primary_name": "SANAVBARI NIKITENKO",
+    "referent_count": 1,
+    "relationships": [],
+    "restrictions": {},
+    "sanction_reasons": [
+      "participation in the activity of a terrorist organization; participation in the activity of an illegal armed formation"
+    ],
+    "sanctions_lists": ["INTERPOL"],
+    "sanctions_programs": ["INTERPOL-RN"],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": ["https://www.interpol.int/How-we-work/Notices/View-Red-Notices"],
+    "topics": ["crime", "wanted"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-224TRezPqwzhQZ37exWxtX",
+    "additional_info": null,
+    "addresses": [],
+    "adverse_media": [],
+    "birth_years": [1992],
+    "blocking_keys": ["M:NKTNK", "M:SNFPR", "S:N235", "S:S516"],
+    "call_sign": null,
+    "categories": ["CRIME"],
+    "citizenship": [],
+    "content_hash": "6cca44624a0033a5daacca5844e135373b6af52c",
+    "countries": ["tj"],
+    "datasets": ["interpol_red_notices"],
+    "date_of_birth": "1992-06-28",
+    "enforcements": [],
+    "entity_type": "Individual",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2024-03-04T17:09:51",
+    "gender": "female",
+    "identification_numbers": [],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2025-10-06T18:27:01",
+    "last_seen": "2026-11-29T11:20:36",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": [],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": ["nikitenko sanavbari", "sanavbari nikitenko"],
+    "names": [
+      {
+        "name": "SANAVBARI NIKITENKO",
+        "normalized": "sanavbari nikitenko",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": ["ru"],
+    "os_schema": "Person",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": "KOFARNIKHON TOWN",
+    "primary_name": "SANAVBARI NIKITENKO",
+    "referent_count": 1,
+    "relationships": [],
+    "restrictions": {},
+    "sanction_reasons": [
+      "participation in the activity of a terrorist organization; participation in the activity of an illegal armed formation"
+    ],
+    "sanctions_lists": ["INTERPOL"],
+    "sanctions_programs": ["INTERPOL-RN"],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": ["https://www.interpol.int/How-we-work/Notices/View-Red-Notices"],
+    "topics": ["crime", "wanted"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-224cDeEU5DQiFJ4W3hbagh",
+    "additional_info": "(also Shulake, Inc., Tony D. Shumate and Associates, Inc., Wilson and Colson, P.C., Mac-Son Investment Corp., Mac-Mates Partners)",
+    "addresses": ["Fayetteville, GA 30214"],
+    "adverse_media": [],
+    "birth_years": [],
+    "blocking_keys": ["M:ALSN", "M:JMS", "M:JR", "S:J420", "S:J600", "S:W325"],
+    "call_sign": null,
+    "categories": ["REG"],
+    "citizenship": [],
+    "content_hash": "8c72ac6d8440573fddb834d26ff14bc09f24b0f8",
+    "countries": ["us"],
+    "datasets": ["us_sam_exclusions"],
+    "date_of_birth": null,
+    "enforcements": [],
+    "entity_type": "Individual",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2026-03-30T15:36:11",
+    "gender": null,
+    "identification_numbers": [],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2026-07-11T07:55:01",
+    "last_seen": "2026-11-29T08:42:34",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": ["2012-07-27"],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": ["james jr o wilson", "james o wilson jr"],
+    "names": [
+      {
+        "name": "James O. Wilson Jr.",
+        "normalized": "james o wilson jr",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": [],
+    "os_schema": "Person",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": null,
+    "primary_name": "James O. Wilson Jr.",
+    "referent_count": 1,
+    "relationships": [],
+    "restrictions": {},
+    "sanction_reasons": [],
+    "sanctions_lists": ["HUD"],
+    "sanctions_programs": ["NonProcurement"],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": ["https://sam.gov/data-services/Exclusions/Public%20V2?privacy=Public"],
+    "topics": ["debarment"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-226GXBdQ5p6NjgrTpTQNVW",
+    "additional_info": "505301001 (other-Other identification number) (KPP)",
+    "addresses": [
+      "144001, Russian Federation, Moscow region, Electrostal, Karl Marx St., 1",
+      "УЛ. КАРЛА МАРКСА Д.1, Г. ЭЛЕКТРОСТАЛЬ, МОСКОВСКАЯ ОБЛАСТЬ, 144001",
+      "Karl Marx St., 1, Electrostal, RUSSIAN FEDERATION, 144001",
+      "Electrostal, Karl Marx St., 1, Moscow, Russian Federation, 144001",
+      "Російська Федерація, 144001, Московська обл., м. Електросталь, вул. Карла Маркса, буд. 1"
+    ],
+    "adverse_media": [],
+    "birth_years": [],
+    "blocking_keys": [
+      "M:AFTR",
+      "M:AKTSNRN",
+      "M:ALKTRSTL",
+      "M:ALKTRSTLSK",
+      "M:AMN",
+      "M:AMS",
+      "M:APN",
+      "M:AS",
+      "M:ASM",
+      "M:FJ",
+      "M:FPRK",
+      "M:FTKRT",
+      "M:JNT",
+      "M:K",
+      "M:KMKL",
+      "M:KMKLMXNKL",
+      "M:KMKMKNXN",
+      "M:KMKS",
+      "M:MKNKS",
+      "M:MKT",
+      "M:MXNK",
+      "M:MXNKL",
+      "M:N",
+      "M:NLFNSN",
+      "M:NM",
+      "M:NMT",
+      "M:NRT",
+      "M:PLNT",
+      "M:PRTTS",
+      "M:RSFNTRSSK",
+      "M:RSP",
+      "M:RT",
+      "M:SFT",
+      "M:SLNSK",
+      "M:SLNSKH",
+      "M:SLNSKJ",
+      "M:STK",
+      "M:TFRSTF",
+      "S:A136",
+      "S:A232",
+      "S:C413",
+      "S:E200",
+      "S:E323",
+      "S:E420",
+      "S:F610",
+      "S:I450",
+      "S:J530",
+      "S:K424",
+      "S:M151",
+      "S:M152",
+      "S:M220",
+      "S:N000",
+      "S:N315",
+      "S:N400",
+      "S:N420",
+      "S:N630",
+      "S:O150",
+      "S:P353",
+      "S:P623",
+      "S:Q000",
+      "S:Q412",
+      "S:R100",
+      "S:R215",
+      "S:R300",
+      "S:S312",
+      "S:T162",
+      "S:U240",
+      "S:V200",
+      "S:V263",
+      "S:Z120",
+      "S:Z352"
+    ],
+    "call_sign": null,
+    "categories": ["SAN"],
+    "citizenship": [],
+    "content_hash": "736540c6ee3035367f4e0bae60faf0c0f1abdae9",
+    "countries": ["ru"],
+    "datasets": [
+      "eu_journal_sanctions",
+      "ch_seco_sanctions",
+      "ext_ru_egrul",
+      "be_fod_sanctions",
+      "ua_nsdc_sanctions",
+      "ua_war_sanctions",
+      "eu_fsf",
+      "mc_fund_freezes"
+    ],
+    "date_of_birth": null,
+    "enforcements": [],
+    "entity_type": "Organization",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2023-12-13T09:22:01",
+    "gender": null,
+    "identification_numbers": [
+      {
+        "type": "National ID",
+        "number": "505301001",
+        "normalized": "505301001",
+        "country": "ru"
+      },
+      {
+        "type": "Tax Number",
+        "number": "5053002307",
+        "normalized": "5053002307",
+        "country": "ru"
+      },
+      {
+        "type": "Registration Number",
+        "number": "1025007108390",
+        "normalized": "1025007108390",
+        "country": "ru"
+      },
+      {
+        "type": "INN",
+        "number": "5053002307",
+        "normalized": "5053002307",
+        "country": "ru"
+      },
+      {
+        "type": "OGRN",
+        "number": "1025007108390",
+        "normalized": "1025007108390",
+        "country": "ru"
+      },
+      {
+        "type": "Other identification number",
+        "number": "505301001",
+        "normalized": "505301001",
+        "country": "ru"
+      }
+    ],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2026-11-16T09:16:08",
+    "last_seen": "2026-11-29T12:25:05",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": ["2025-06-03", "2025-05-20", "2025-05-20", "2023-12-07"],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": [
+      "after and chemical company d elektrostal joint mechanical n named open plant stock zelinsky",
+      "after chemicalmechanical company d elektrostal joint n named open plant stock zelinsky",
+      "after d ehmz n named ojsc zelinsky",
+      "aktsionerne d elektrostalskyi imeni khimikomekhanichnyi m tovarystvo vidkryte zavod zelinskoho",
+      "d de de e fabrica mecanicos n nome o produtos que quimicos recebeu zelinsky",
+      "d ehmz jsc n zelinsky",
+      "d ehmz ny nyrt zelinszkij",
+      "d ehmz ny rt zelinszkij",
+      "d elektrosztali es mechanikai mukodo ny nyilvanosan reszvenytarsasag uzem vegyi zelinszkij",
+      "elektrosztali ny d zelinszkij vegyi es mechanikai uzem nyilvanosan mukodo reszvenytarsasag",
+      "fabrica de produtos quimicos e mecanicos que recebeu o nome de n d zelinsky",
+      "jsc n d zelinsky ehmz",
+      "ny d zelinszkij ehmz nyrt",
+      "ny d zelinszkij ehmz rt",
+      "ojsc ehmz named after n d zelinsky",
+      "open joint stock company elektrostal chemical and mechanical plant named after n d zelinsky",
+      "open joint stock company elektrostal chemicalmechanical plant named after n d zelinsky",
+      "vidkryte aktsionerne tovarystvo elektrostalskyi khimikomekhanichnyi zavod imeni m d zelinskoho"
+    ],
+    "names": [
+      {
+        "name": "OJSC EHMZ named after N. D. Zelinsky",
+        "normalized": "ojsc ehmz named after n d zelinsky",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ЭЛЕКТРОСТАЛЬСКИЙ ХИМИКО-МЕХАНИЧЕСКИЙ ЗАВОД\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "»Ny. D. Zelinszkij EHMZ« Rt.",
+        "normalized": "ny d zelinszkij ehmz rt",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Open Joint Stock Company ‘Elektrostal Chemical and Mechanical Plant named after N.D. Zelinsky’",
+        "normalized": "open joint stock company elektrostal chemical and mechanical plant named after n d zelinsky",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ЭЛЕКТРОСТАЛЬСКИЙ ХИМИКО-МЕХАНИЧЕСКИЙ ЗАВОД ИМЕНИ Н.Д. ЗЕЛИНСКОГО\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Fábrica de produtos químicos e mecânicos que recebeu o nome de N.D. Zelinsky",
+        "normalized": "fabrica de produtos quimicos e mecanicos que recebeu o nome de n d zelinsky",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Открытое акционерное общество “Электростальский Химико-Механический Завод Имени Н.Д. Зелинского\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "»Elektrosztali Ny. D. Zelinszkij Vegyi és Mechanikai Üzem« Nyilvánosan Működő Részvénytársaság",
+        "normalized": "elektrosztali ny d zelinszkij vegyi es mechanikai uzem nyilvanosan mukodo reszvenytarsasag",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Open Joint Stock Company “Elektrostal Chemical and Mechanical Plant named after N.D. Zelinsky”",
+        "normalized": "open joint stock company elektrostal chemical and mechanical plant named after n d zelinsky",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОАО \"Электростальский Химико-Механический Завод Имени Н.Д. Зелинского\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Open Joint-Stock Company \"Elektrostal ChemicalMechanical Plant named after N.D.Zelinsky\"",
+        "normalized": "open joint stock company elektrostal chemicalmechanical plant named after n d zelinsky",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "JSC “N.D. Zelinsky EHMZ”",
+        "normalized": "jsc n d zelinsky ehmz",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Открытое акционерное общество \"Электростальский химикомеханический завод имени Н.Д.Зелинского\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Ny. D. Zelinszkij EHMZ Nyrt.",
+        "normalized": "ny d zelinszkij ehmz nyrt",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Відкрите акціонерне товариство \"Електростальський хімікомеханічний завод імені М.Д.Зелінського\"",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОАО \"ЭХМЗ им Н.Д. Зелинского”",
+        "normalized": "",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Электростальский Химико-Механический Завод Имени Н.Д. Зелинского",
+        "normalized": "",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОАО ‘ЭХМЗ им Н.Д. Зелинского’",
+        "normalized": "",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Открытое акционерное общество ‘Электростальский Химико-Механический Завод Имени Н.Д. Зелинского’",
+        "normalized": "",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Vidkryte aktsionerne tovarystvo \"Elektrostalskyi khimikomekhanichnyi zavod imeni M.D.Zelinskoho\"",
+        "normalized": "vidkryte aktsionerne tovarystvo elektrostalskyi khimikomekhanichnyi zavod imeni m d zelinskoho",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "JSC ‘N.D. Zelinsky EHMZ’",
+        "normalized": "jsc n d zelinsky ehmz",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОАО ‘Электростальский Химико-Механический Завод Имени Н.Д. Зелинского’",
+        "normalized": "",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "ОАО “ЭХМЗ им Н.Д. Зелинского”",
+        "normalized": "",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      },
+      {
+        "name": "Открытое акционерное общество “Электростальский Химико-Механический Завод Имени Н.Д. Зелинского”",
+        "normalized": "",
+        "alias_type": "A.K.A.",
+        "is_primary": false,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": [],
+    "os_schema": "Company",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": null,
+    "primary_name": "OJSC EHMZ named after N. D. Zelinsky",
+    "referent_count": 9,
+    "relationships": [
+      {
+        "type": "Ownership",
+        "related_entity": "Ownership"
+      }
+    ],
+    "restrictions": {},
+    "sanction_reasons": [
+      "OJSC “EHMZ named after N. D. Zelinsky” is a Russian manufacturer of filter-type personal and collective protective equipment, including for the Ministry of Defence of the Russian Federation and other Russian government institutions. In addition, the company produces filters for tanks, armoured vehicles and military aircraft, used by the Russian military. OJSC “EHMZ named after N. D. Zelinsky” is therefore supporting materially the Government of the Russian Federation, which is responsible for th",
+      "2025/933 (OJ L202500933)",
+      "2025/933 (OJ L202500933)"
+    ],
+    "sanctions_lists": [
+      "State Secretariat for Economic Affairs",
+      "ГУР МО України",
+      "Directorate‑General for Financial Stability, Financial Services and Capital Markets Union",
+      "Federal Public Service Finance",
+      "Council of the European Union",
+      "National Security and Defense Council",
+      "Principauté de Monaco"
+    ],
+    "sanctions_programs": [
+      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41",
+      "SECO-UKRAINE",
+      "UKR",
+      "EU-UKR",
+      "813/2023",
+      "UA-SA1644"
+    ],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": [
+      "https://war-sanctions.gur.gov.ua/en/sanctions/companies/11783",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0269",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500933",
+      "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html",
+      "https://war-sanctions.gur.gov.ua/en",
+      "https://finance.belgium.be/en/treasury/financial-sanctions",
+      "https://eur-lex.europa.eu/",
+      "https://www.president.gov.ua/documents/8132023-49165"
+    ],
+    "topics": ["sanction"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  },
+  {
+    "_id": "OS-NK-2289bSJ8pUnEaydMkBdirS",
+    "additional_info": null,
+    "addresses": [],
+    "adverse_media": [],
+    "birth_years": [],
+    "blocking_keys": ["M:ALM", "M:PL", "M:RLS", "S:P300", "S:R320", "S:W340"],
+    "call_sign": null,
+    "categories": ["REG"],
+    "citizenship": [],
+    "content_hash": "e8d1ab6fb21a9ee43b1448710297a288c4476e37",
+    "countries": ["us"],
+    "datasets": ["us_finra_actions", "us_finra_barred"],
+    "date_of_birth": null,
+    "enforcements": [],
+    "entity_type": "Individual",
+    "first_ingested_at": {
+      "$date": "2026-10-11T08:40:33.071Z"
+    },
+    "first_seen": "2024-04-26T02:02:02",
+    "gender": null,
+    "identification_numbers": [
+      {
+        "type": "National ID",
+        "number": "2847856",
+        "normalized": "2847856",
+        "country": "us"
+      }
+    ],
+    "imo_number": null,
+    "imo_number_raw": null,
+    "is_deceased": false,
+    "is_delisted": false,
+    "last_change": "2026-04-01T12:55:34",
+    "last_seen": "2026-11-28T02:02:06",
+    "last_updated": null,
+    "legal_authorities": [],
+    "listing_dates": [],
+    "listing_info": null,
+    "mmsi": null,
+    "name_variants": ["paul roles", "paul roles william", "paul william roles"],
+    "names": [
+      {
+        "name": "PAUL ROLES",
+        "normalized": "paul roles",
+        "alias_type": "Primary Name",
+        "is_primary": true,
+        "is_low_quality": false
+      },
+      {
+        "name": "PAUL WILLIAM ROLES",
+        "normalized": "paul william roles",
+        "alias_type": "Name",
+        "is_primary": false,
+        "is_low_quality": false
+      }
+    ],
+    "nationalities": [],
+    "os_schema": "Person",
+    "pep_is_active": false,
+    "pep_roles": [],
+    "place_of_birth": null,
+    "primary_name": "PAUL ROLES",
+    "referent_count": 2,
+    "relationships": [],
+    "restrictions": {},
+    "sanction_reasons": [],
+    "sanctions_lists": ["Financial Industry Regulatory Authority"],
+    "sanctions_programs": [],
+    "sanctions_types": [],
+    "source": "OPENSANCTIONS",
+    "source_urls": [
+      "http://brokercheck.finra.org/Individual/Summary/2847856",
+      "https://www.finra.org/rules-guidance/oversight-enforcement/disciplinary-actions#:~:text=FINRA%20takes%20disciplinary%20actions%20against,the%20Municipal%20Securities%20Rulemaking%20Board."
+    ],
+    "topics": ["reg.action"],
+    "updated_at": {
+      "$date": "2026-11-29T16:26:14.289Z"
+    },
+    "vessel_flag": null,
+    "vessel_type": null,
+    "wikidata_id": null
+  }
+]

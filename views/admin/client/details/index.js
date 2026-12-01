@@ -3,16 +3,13 @@ import { getClientById } from "@/app/dashboard/client/list/actions";
 import { PageDescription, PageHeader, PageTitle } from "@/components/common";
 import LabelDetails from "@/components/LabelDetails";
 import { Button } from "@/components/ui/button";
-import { Label } from "@/components/ui/label";
-import { Separator } from "@/components/ui/separator";
-import { Skeleton } from "@/components/ui/skeleton";
+
 import { IconEdit } from "@tabler/icons-react";
 import { Fragment, useEffect, useState } from "react";
 
 export default function ClientDetails({ id }) {
   const [loading, setLoading] = useState(true);
   const [client, setClient] = useState(null);
-  console.log("client", client);
 
   useEffect(() => {
     setLoading(true);
@@ -35,7 +32,7 @@ export default function ClientDetails({ id }) {
           <IconEdit /> Edit
         </Button>
       </div>
-      <div className=" mt-8 space-y-4">
+      <div className="mt-8 space-y-4">
         {/* Company Information */}
         <div className="p-8 border rounded-lg">
           <div className=" mb-12">

@@ -26,6 +26,7 @@ import {
   IconUrgent,
   IconUser,
   IconFilePlus,
+  IconNetwork,
 } from "@tabler/icons-react";
 import { NavMain } from "@/components/nav-main";
 import { NavUser } from "@/components/nav-user";
@@ -42,7 +43,6 @@ import {
   Wallet,
   Send,
   Download,
-  Landmark,
   ReceiptText,
   PackageSearch,
   Tags,
@@ -99,6 +99,11 @@ export default function ClientSidebar({ ...props }) {
         },
       ],
     },
+    {
+      title: "Open sanctions",
+      icon: IconNetwork,
+      url: "/dashboard/client/open-sanctions",
+    },
   ];
   const onBoardingMenuItems = [
     {
@@ -127,41 +132,11 @@ export default function ClientSidebar({ ...props }) {
       icon: IconUser,
       url: "/dashboard/client/staffs",
     },
-    // {
-    //   title: "Case manager",
-    //   icon: IconObjectScan,
-    //   url: "/dashboard/client/monitoring-and-cases/case-manager",
-    // },
+
     {
       title: "Customers",
       icon: IconUsers,
       url: "/dashboard/client/onboarding/customer-queue",
-      // children: [
-      //   {
-      //     title: "Overview",
-      //     icon: IconListDetails,
-      //     url: "/dashboard/client/onboarding/customer-queue",
-      //   },
-      //   {
-      //     title: "Pending",
-      //     url: "/dashboard/client/onboarding/customer-queue/pending",
-      //     icon: IconDatabase,
-      //     current: true,
-      //   },
-      //   {
-      //     title: "Rejected",
-      //     url: "/dashboard/client/onboarding/customer-queue/rejected",
-      //     icon: IconPentagonX,
-      //     current: true,
-      //   },
-
-      //   {
-      //     title: "In Review",
-      //     url: "/dashboard/client/onboarding/customer-queue/in-review",
-      //     icon: IconProgress,
-      //     current: true,
-      //   },
-      // ],
     },
     ...(isBranch
       ? []
@@ -549,15 +524,7 @@ export default function ClientSidebar({ ...props }) {
         { title: "Track Status", url: "/dashboard/client/track-status", icon: Building2 },
       ],
     },
-    // {
-    //   title: "Conveyancer Portal",
-    //   items: [
-    //     { title: "Matter Management", url: "/dashboard/client/conveyancer/matters", icon: Scale },
-    //     { title: "Title Searches", url: "/dashboard/client/conveyancer/title-search", icon: Search },
-    //     { title: "Settlements", url: "/dashboard/client/conveyancer/settlements", icon: CreditCard },
-    //     // { title: "Trust Account", url: "/conveyancer/trust", icon: CreditCard },
-    //   ],
-    // },
+
     {
       title: "Agent Portal",
       items: [
@@ -566,14 +533,6 @@ export default function ClientSidebar({ ...props }) {
         { title: "Contracts", url: "/dashboard/client/agent/contracts", icon: FileText },
       ],
     },
-    // {
-    //   title: "Compliance",
-    //   items: [
-    //     { name: "AML Dashboard", href: "/compliance/aml", icon: ShieldCheck },
-    //     { name: "Case Management", href: "/compliance/cases", icon: FileText },
-    //     { name: "Reports", href: "/compliance/reports", icon: BarChart3 },
-    //   ],
-    // },
   ];
 
   const preciousMetalMenu = [
@@ -588,21 +547,11 @@ export default function ClientSidebar({ ...props }) {
     },
   ];
   const dueDiligenceMenu = [
-    // {
-    //   title: "Compliance Officer & GB",
-    //   icon: IconListDetails,
-    //   url: "/dashboard/client/due-diligence/compliance-officer-and-governing-body",
-    // },
     {
       title: "Personnel (PDD)",
       icon: IconUser,
       url: "/dashboard/client/due-diligence/personnel",
     },
-    // {
-    //   title: "Compliance ",
-    //   icon: IconListDetails,
-    //   url: "/dashboard/client/due-diligence/compliance-officer",
-    // },
   ];
   const cryptoMenu = [
     {

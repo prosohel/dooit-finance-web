@@ -7,7 +7,6 @@ import {
 } from "@/app/dashboard/client/list/actions";
 import useClientStore from "@/app/store/useClient";
 import CustomPagination from "@/components/CustomPagination";
-
 import {
   AlertDialog,
   AlertDialogAction,
@@ -27,7 +26,6 @@ import {
   DropdownMenuLabel,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-
 import {
   IconDotsVertical,
   IconEdit,
@@ -42,6 +40,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { useRouter } from "next/navigation";
+
 export default function ClientList() {
   const {
     clients,
