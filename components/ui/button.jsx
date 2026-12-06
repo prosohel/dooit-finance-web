@@ -12,7 +12,7 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          ' bg-linear-to-b from-green-800 to-green-900 text-primary-foreground hover:bg-primary/90  ring-1 ring-white/20 ring-offset-1 ring-offset-green-800  ring-inset active:scale-98 font-medium',
+          ' bg-linear-to-b from-green-900 to-primary text-primary-foreground hover:bg-primary/90  ring-1 ring-white/20 ring-offset-1 ring-offset-green-800  ring-inset active:scale-98 font-medium',
         destructive:
           'bg-destructive text-white hover:bg-destructive/90 focus-visible:ring-destructive/20 dark:focus-visible:ring-destructive/40 dark:bg-destructive/60',
         outline:
