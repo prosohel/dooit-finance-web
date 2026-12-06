@@ -1,6 +1,6 @@
 "use client";
 import dynamic from "next/dynamic";
-import React from "react";
+import React, { useEffect } from "react";
 import { IconBuilding, IconShip, IconUser, IconUserQuestion } from "@tabler/icons-react";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
@@ -8,6 +8,7 @@ import { StatusPill } from "@/components/ui/StatusPill";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 import data from "../data.json";
+import { getAllOpenSanctions } from "@/app/dashboard/client/open-sanctions/action";
 
 const CustomResizableTable = dynamic(() => import("@/components/ui/CustomResizable"), {
   ssr: false,
@@ -24,7 +25,11 @@ const ENTITY_STYLES = {
   Organization: { icon: IconBuilding, avatar: "bg-sky-100 text-sky-700", label: "Organization" },
   Vessel: { icon: IconShip, avatar: "bg-teal-100 text-teal-700", label: "Vessel" },
 };
-const FALLBACK_ENTITY = { icon: IconUserQuestion, avatar: "bg-muted text-muted-foreground", label: "Unknown" };
+const FALLBACK_ENTITY = {
+  icon: IconUserQuestion,
+  avatar: "bg-muted text-muted-foreground",
+  label: "Unknown",
+};
 
 // Topics are the most human-readable risk signal in the record; order matters,
 // the most severe flags are listed first.
@@ -32,7 +37,10 @@ const TOPIC_STYLES = {
   sanction: { label: "Sanctioned", className: "bg-red-50 text-red-700 border-red-200" },
   wanted: { label: "Wanted", className: "bg-red-50 text-red-700 border-red-200" },
   crime: { label: "Crime", className: "bg-orange-50 text-orange-700 border-orange-200" },
-  "mare.shadow": { label: "Shadow Fleet", className: "bg-indigo-50 text-indigo-700 border-indigo-200" },
+  "mare.shadow": {
+    label: "Shadow Fleet",
+    className: "bg-indigo-50 text-indigo-700 border-indigo-200",
+  },
   debarment: { label: "Debarred", className: "bg-amber-50 text-amber-800 border-amber-200" },
   poi: { label: "Person of Interest", className: "bg-slate-100 text-slate-700 border-slate-200" },
   "role.pep": { label: "PEP", className: "bg-purple-50 text-purple-700 border-purple-200" },
@@ -107,11 +115,7 @@ const titleCase = (s) =>
 function TooltipList({ title, items, renderItem }) {
   return (
     <TooltipContent className="w-72 max-w-xs p-0">
-      {title && (
-        <p className="border-b border-background/20 px-3 py-1.5 font-semibold">
-          {title}
-        </p>
-      )}
+      {title && <p className="border-b border-background/20 px-3 py-1.5 font-semibold">{title}</p>}
       <ul className="max-h-60 space-y-1 overflow-y-auto overscroll-contain px-3 py-2">
         {items.map((item, i) => (
           <li key={i} className="break-words leading-snug">
@@ -241,8 +245,7 @@ const columns = [
     size: 200,
     cell: ({ row }) => {
       const topics = [...(row.original.topics || [])].sort(
-        (a, b) =>
-          (TOPIC_ORDER.indexOf(a) + 1 || 99) - (TOPIC_ORDER.indexOf(b) + 1 || 99)
+        (a, b) => (TOPIC_ORDER.indexOf(a) + 1 || 99) - (TOPIC_ORDER.indexOf(b) + 1 || 99),
       );
       if (!topics.length) return <span className="text-sm text-muted-foreground">-</span>;
       return (
@@ -349,7 +352,7 @@ const columns = [
                     <AvatarFallback
                       className={cn(
                         "text-[0.55rem] font-bold",
-                        AUTHORITY_COLORS[i % AUTHORITY_COLORS.length]
+                        AUTHORITY_COLORS[i % AUTHORITY_COLORS.length],
                       )}
                     >
                       {authorityCode(name)}
@@ -405,7 +408,9 @@ const columns = [
         <div className="space-y-0.5 text-xs">
           <p>
             <span className="text-muted-foreground">Listed: </span>
-            <span className="text-gray-700">{formatDate(listed) || formatDate(r.first_seen) || "-"}</span>
+            <span className="text-gray-700">
+              {formatDate(listed) || formatDate(r.first_seen) || "-"}
+            </span>
           </p>
           <p>
             <span className="text-muted-foreground">Changed: </span>
@@ -418,6 +423,21 @@ const columns = [
 ];
 
 export default function OpenSanctionsList() {
+  const [openSanctionsData, setOpenSanctionsData] = React.useState(data);
+
+  const fetchOpenSanctionsData = async () => {
+    try {
+      const data = await getAllOpenSanctions();
+      console.log("Fetched open sanctions data:", data);
+      setOpenSanctionsData(data);
+    } catch (error) {
+      console.error("Error fetching open sanctions data:", error);
+    }
+  };
+
+  useEffect(() => {
+    fetchOpenSanctionsData();
+  }, []);
   return (
     <div>
       <div className="mb-2">
