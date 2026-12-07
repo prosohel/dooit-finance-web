@@ -9,13 +9,14 @@ export default function HomePage() {
   const router = useRouter();
   useEffect(() => {
     if (session?.data) {
-      if (session.data?.user?.userType === "dooit") {
-        router.replace("/dashboard/admin");
-      } else if (session.data?.user?.userType === "client" || "branch") {
-        router.replace("/dashboard/client");
-      } else {
-        router.replace("/dashboard/client");
-      }
+      // if (session.data?.user?.userType === "dooit") {
+      //   router.replace("/dashboard/admin");
+      // } else if (session.data?.user?.userType === "client" || "branch") {
+      //   router.replace("/dashboard/client");
+      // } else {
+      //   router.replace("/dashboard/client");
+      // }
+      router.replace("/dashboard/client");
     } else {
       router.push("/auth/login");
     }

@@ -546,23 +546,6 @@ const AlertsTab = () => {
     };
   }, [currentPage, limit, aiOnly, filters, search, searchField]);
 
-  // useEffect(() => {
-  //   const fetchAiSummary = async () => {
-  //     try {
-  //       const response = await getDailyAIsummary();
-  //       console.log("AI summary response", response);
-  //       if (response?.ok) {
-  //         setAiAnalyticsSummary(response?.data);
-  //       } else {
-  //         console.error("Failed to get AI summary", response?.detail);
-  //       }
-  //     } catch (error) {
-  //       console.error("Failed to get AI summary", error);
-  //     }
-  //   };
-  //   fetchAiSummary();
-  // }, []);
-
   return (
     <div>
       <div className="flex items-center justify-between bg-white  rounded-md ">

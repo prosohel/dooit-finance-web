@@ -79,7 +79,9 @@ export default function FacetMultiSelect({
             {label}
             {value.length > 0 && (
               <span className="ml-1.5 rounded bg-primary/10 px-1.5 text-xs font-semibold text-primary">
-                {value.length === 1 ? value[0] : value.length}
+                {value.length === 1
+                  ? options.find((o) => o.value === value[0])?.label || value[0]
+                  : value.length}
               </span>
             )}
           </span>
@@ -113,7 +115,12 @@ export default function FacetMultiSelect({
               {allOptions.map((o) => {
                 const isSelected = selected.has(o.value);
                 return (
-                  <CommandItem key={o.value} value={o.value} onSelect={() => toggle(o.value)}>
+                  <CommandItem
+                    key={o.value}
+                    value={o.value}
+                    keywords={o.label ? [o.label] : undefined}
+                    onSelect={() => toggle(o.value)}
+                  >
                     <span
                       className={cn(
                         "flex size-4 shrink-0 items-center justify-center rounded border",

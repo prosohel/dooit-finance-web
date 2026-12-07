@@ -14,16 +14,9 @@ import {
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { StatusPill } from "@/components/ui/StatusPill";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
+import CustomPagination from "@/components/CustomPagination";
 import { cn } from "@/lib/utils";
 import {
   getAllOpenSanctions,
@@ -40,7 +33,8 @@ const CustomResizableTable = dynamic(() => import("@/components/ui/CustomResizab
   ssr: false,
 });
 
-const PAGE_SIZES = [25, 50, 100, 200];
+// Must be one of CustomPagination's page-size options (10–50).
+const DEFAULT_PAGE_SIZE = 20;
 const DEFAULT_SORT = "name_asc";
 const DEFAULT_MAX_OFFSET = 50000;
 
@@ -520,27 +514,6 @@ function SourceSummary({ summary, selected, onToggle }) {
   );
 }
 
-function PageJump({ page, max, onJump }) {
-  const [draft, setDraft] = React.useState(String(page));
-  React.useEffect(() => setDraft(String(page)), [page]);
-  const commit = () => {
-    const n = Math.min(Math.max(parseInt(draft, 10) || 1, 1), max);
-    setDraft(String(n));
-    if (n !== page) onJump(n);
-  };
-  return (
-    <Input
-      aria-label="Page number"
-      inputMode="numeric"
-      value={draft}
-      onChange={(e) => setDraft(e.target.value.replace(/\D/g, ""))}
-      onBlur={commit}
-      onKeyDown={(e) => e.key === "Enter" && commit()}
-      className="h-8 w-16 bg-white text-center text-sm"
-    />
-  );
-}
-
 /* ------------------------------------------------------------------ */
 /* Page                                                                */
 /* ------------------------------------------------------------------ */
@@ -558,7 +531,7 @@ export default function OpenSanctionsList() {
   const [filters, setFilters] = React.useState(DEFAULT_FILTERS);
   const [sort, setSort] = React.useState(DEFAULT_SORT);
   const [page, setPage] = React.useState(1);
-  const [pageSize, setPageSize] = React.useState(25);
+  const [pageSize, setPageSize] = React.useState(DEFAULT_PAGE_SIZE);
   // Cursor mode (GET /entities/stream) for results past the 50,000 offset cap.
   // `stack[i]` is the after_id that loads cursor page i; index 0 starts the stream.
   const [cursor, setCursor] = React.useState(null);
@@ -713,7 +686,6 @@ export default function OpenSanctionsList() {
         </div>
         <div className="flex flex-wrap items-end gap-3">
           <SourceSummary summary={summary} selected={filters.source} onToggle={toggleSource} />
-          <RefreshOpenSanctionsDialog />
         </div>
       </div>
 
@@ -731,6 +703,9 @@ export default function OpenSanctionsList() {
         facetsLoading={facetsLoading}
         onRefreshFacets={() => loadFacets(true)}
       />
+      <div className="flex justify-end">
+        <RefreshOpenSanctionsDialog />
+      </div>
 
       {result.partialSources.length > 0 && !loading && (
         <div className="flex items-start gap-2 rounded-md border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
@@ -798,44 +773,10 @@ export default function OpenSanctionsList() {
         </div>
       )}
 
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-md bg-white p-3">
-        <div className="flex items-center gap-2 text-xs text-muted-foreground">
-          <span>Rows per page</span>
-          <Select
-            value={String(pageSize)}
-            onValueChange={(v) => {
-              setPageSize(Number(v));
-              setPage(1);
-              setCursor((c) => (c ? { ...c, stack: [null], index: 0 } : c));
-            }}
-          >
-            <SelectTrigger size="sm" aria-label="Rows per page" className="w-20 bg-white text-xs">
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
-              {PAGE_SIZES.map((s) => (
-                <SelectItem key={s} value={String(s)}>
-                  {s}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-        </div>
-
-        <div className="flex items-center gap-2 text-xs">
-          {cursor ? (
-            <span className="text-muted-foreground">Cursor page {cursor.index + 1}</span>
-          ) : (
-            <>
-              <span className="text-muted-foreground">Page</span>
-              <PageJump page={page} max={lastPage} onJump={setPage} />
-              <span className="text-muted-foreground">
-                of {p && !p.total_is_exact ? "about " : ""}
-                {numberFormat.format(lastPage)}
-                {totalPages > maxPage && " (offset limit)"}
-              </span>
-            </>
-          )}
+      {cursor ? (
+        // Cursor pages have no total, so the numbered pager can't represent them.
+        <div className="my-4 flex items-center justify-end gap-2 rounded-md bg-white p-4 text-xs">
+          <span className="text-muted-foreground">Cursor page {cursor.index + 1}</span>
           <Button
             type="button"
             variant="outline"
@@ -857,7 +798,19 @@ export default function OpenSanctionsList() {
             <IconChevronRight className="size-4" />
           </Button>
         </div>
-      </div>
+      ) : (
+        <CustomPagination
+          currentPage={page}
+          // Cap at the offset limit so the pager never offers unreachable pages.
+          totalItems={Math.min(p?.total || 0, lastPage * pageSize)}
+          limit={pageSize}
+          onPageChange={({ selected }) => setPage(Math.min(Math.max(selected + 1, 1), lastPage))}
+          onChangeLimit={(v) => {
+            setPageSize(Number(v));
+            setPage(1);
+          }}
+        />
+      )}
 
       <EntityDetailSheet
         recordId={selected?.record_id || null}
