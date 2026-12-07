@@ -3,21 +3,16 @@
 import { useRef, useState, lazy, Suspense, useEffect } from "react";
 import {
   IconFolderOff,
-  IconBriefcase,
   IconUser,
   IconCreditCard,
-  IconFolder,
   IconClipboardList,
   IconLoader2,
   IconSitemap,
   IconCoins,
   IconFileStack,
   IconAlertTriangle,
-  IconLayoutSidebarLeftCollapse,
-  IconLayoutSidebarLeftExpand,
   IconUserScan,
   IconFolderPlus,
-  IconUsers,
 } from "@tabler/icons-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
