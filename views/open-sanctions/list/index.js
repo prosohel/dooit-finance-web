@@ -684,9 +684,9 @@ export default function OpenSanctionsList() {
             )}
           </p>
         </div>
-        <div className="flex flex-wrap items-end gap-3">
+        {/* <div className="flex flex-wrap items-end gap-3">
           <SourceSummary summary={summary} selected={filters.source} onToggle={toggleSource} />
-        </div>
+        </div> */}
       </div>
 
       <FilterToolbar
