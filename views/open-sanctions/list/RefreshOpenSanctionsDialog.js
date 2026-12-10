@@ -22,7 +22,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { submitOpenSanctionsLink } from "@/app/dashboard/client/open-sanctions/action";
+import { submitOpenSanctionsLink } from "@/app/dashboard/client/aml-records/action";
 
 const URL_HINT = "https://data.opensanctions.org/artifacts/[PATH]/targets.nested.json";
 
@@ -94,8 +94,8 @@ export default function RefreshOpenSanctionsDialog({ onSubmitted }) {
           <DialogHeader>
             <DialogTitle>Update OpenSanctions data</DialogTitle>
             <DialogDescription>
-              Paste a targets.nested.json link. Only changed records are applied, in the
-              background. Records removed upstream are marked delisted, never deleted.
+              Paste a targets.nested.json link. Only changed records are applied, in the background.
+              Records removed upstream are marked delisted, never deleted.
             </DialogDescription>
           </DialogHeader>
 

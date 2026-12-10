@@ -100,9 +100,9 @@ export default function ClientSidebar({ ...props }) {
       ],
     },
     {
-      title: "Open sanctions",
+      title: "Aml Records",
       icon: IconNetwork,
-      url: "/dashboard/client/open-sanctions",
+      url: "/dashboard/client/aml-records",
     },
   ];
   const onBoardingMenuItems = [

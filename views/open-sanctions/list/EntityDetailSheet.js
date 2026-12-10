@@ -18,7 +18,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { StatusPill } from "@/components/ui/StatusPill";
-import { getOpenSanctionEntity } from "@/app/dashboard/client/open-sanctions/action";
+import { getOpenSanctionEntity } from "@/app/dashboard/client/aml-records/action";
 import { CATEGORY_LABELS } from "./FilterToolbar";
 import { formatDate, titleCase, toList, uniq } from "./utils";
 
@@ -204,7 +204,10 @@ export default function EntityDetailSheet({ recordId, preview, onOpenChange }) {
                     ) : null
                   }
                 />
-                <Row label="Topics" value={toList(r.topics).length ? <Tags items={r.topics} /> : null} />
+                <Row
+                  label="Topics"
+                  value={toList(r.topics).length ? <Tags items={r.topics} /> : null}
+                />
                 <Row label="Sanction types" value={toList(r.sanctions_types).join(", ")} />
               </Section>
 
@@ -248,7 +251,10 @@ export default function EntityDetailSheet({ recordId, preview, onOpenChange }) {
                   }
                 />
                 <Row label="Lists" value={uniq(r.sanctions_lists).join("; ")} />
-                <Row label="Legal authorities" value={uniq(toList(r.legal_authorities)).join("; ")} />
+                <Row
+                  label="Legal authorities"
+                  value={uniq(toList(r.legal_authorities)).join("; ")}
+                />
                 <Row label="Datasets" value={uniq(r.datasets).join(", ")} />
                 {r.listing_info && <ObjectCard value={r.listing_info} />}
               </Section>

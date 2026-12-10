@@ -23,7 +23,7 @@ import {
   getOpenSanctionFacets,
   getOpenSanctionSummary,
   streamOpenSanctions,
-} from "@/app/dashboard/client/open-sanctions/action";
+} from "@/app/dashboard/client/aml-records/action";
 import FilterToolbar, { CATEGORY_LABELS, DEFAULT_FILTERS } from "./FilterToolbar";
 import EntityDetailSheet from "./EntityDetailSheet";
 import RefreshOpenSanctionsDialog from "./RefreshOpenSanctionsDialog";
@@ -672,7 +672,7 @@ export default function OpenSanctionsList() {
     <div className="space-y-3">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-lg font-bold text-gray-800">Sanctions Data Explorer</h1>
+          <h1 className="text-lg font-bold text-gray-800">Sanctions Data</h1>
           <p className="text-sm text-muted-foreground" aria-live="polite">
             {loading
               ? "Searching..."

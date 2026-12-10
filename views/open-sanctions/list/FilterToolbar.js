@@ -235,7 +235,7 @@ export default function FilterToolbar({
             </ButtonGroup>
           </Field>
 
-          <Field label="Source">
+          {/* <Field label="Source">
             <FacetMultiSelect
               label="Source"
               placeholder="Search sources"
@@ -243,7 +243,7 @@ export default function FilterToolbar({
               value={filters.source}
               onChange={set("source")}
             />
-          </Field>
+          </Field> */}
           <Field label="Entity type">
             <FacetMultiSelect
               label="Entity type"
